@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://m.4tu1j.cn/sitemap.xml
